@@ -41,6 +41,7 @@ statistical-data-science/
 | **02** | [Hypothesis Testing & Correlation](./02-hypothesis-testing-and-correlation/) | Neyman–Pearson threshold optimization (Type I / II errors), multi-sample averaging, Pearson's $\chi^2$ goodness-of-fit, Pearson & multiple correlation ($R^2$), permutation testing, Spearman's $\rho$ & Kendall's $\tau$ rank agreement | ✅ Complete |
 | **03** | [Time Series & Regression Modeling](./03-time-series-and-regression-modeling/) | Split-half $t$-test & Foster–Stewart record test, centered moving averages & exponential smoothing, Fourier spectral attenuation, OLS polynomial calibration & Fisher $F$-test model selection, linear/exponential forecasting with confidence bands | ✅ Complete |
 | **04** | *Upcoming Module 4* | Planned expansion | 🔜 Planned |
+| **05** | *Upcoming Module 5* | Planned expansion | 🔜 Planned |
 
 ---
 
